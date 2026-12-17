@@ -80,13 +80,14 @@ author_profile: true
 ### See full list at [Google Scholar](https://scholar.google.com/citations?user=7DnpUlIAAAAJ). ($\*$: co-first author;  ^: corresponding author; #: project leader)
 
 <div class="pub-year-nav">
+  <a href="#year-2027">2027</a>
   <a href="#year-2026">2026</a>
   <a href="#year-2025">2025</a>
   <a href="#year-2024">2024</a>
 </div>
 
-<!-- ====================== 2026 ====================== -->
-<div class="pub-year" id="year-2026">2026</div>
+<!-- ====================== 2027 ====================== -->
+<div class="pub-year" id="year-2027">2027</div>
 
 <table class="pub-table">
 
@@ -97,11 +98,13 @@ author_profile: true
       <br>
       Bingchen Yao*, Haobo Xu*, <u>Haokun Lin#^</u>, Yichen Wu, Ziyu Guo, Renrui Zhang, Zhichao Lu, Zhenan Sun, Ying Wei^,
       <br>
-      <i>Preprint.</i>
+      <i>in 15th International Conference on Learning Representations (<b>ICLR 2027</b>).</i>
       <br>
       [<a href="https://arxiv.org/pdf/2609.38169">PDF</a>]
       [<a href="https://arxiv.org/abs/2609.38169">arXiv</a>]
+      [<a href="https://openreview.net/forum?id=OoetS6pSkM">OpenReview</a>]
       [<a href="https://github.com/Dreamer-Toby/STEPQuant">Github</a>]
+      [<a href="https://mp.weixin.qq.com/s/PxtQIjq0ZSF54WltUs1p6A">Synced/机器之心</a>]
       <!-- [<a href="https://huggingface.co/TencentARC/TokLIP">HuggingFace</a>]
       [<a href="https://mp.weixin.qq.com/s/o9nXvLmpZ9gTtGTmZsQIRQ">QbitAI/量子位</a>]  -->
       [<a href="#" onclick="showBibSTEP()">bibtex</a>]
@@ -125,6 +128,12 @@ author_profile: true
     </td> -->
   </tr>
 
+</table>
+
+<!-- ====================== 2026 ====================== -->
+<div class="pub-year" id="year-2026">2026</div>
+
+<table class="pub-table">
 
   <tr>
     <td style="padding:5px;width:70%;vertical-align:middle;border-right:none;border-bottom:none;">
